@@ -1,0 +1,7 @@
+Nombres: emilio
+Apellidos: zamorano
+Edad: 19 anios
+Estatura: 178 cm
+Telefono: 9611900516
+Genero: Hombre
+
